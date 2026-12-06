@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: samaan-frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: samaan-frontend
+  template:
+    metadata:
+      labels:
+        app: samaan-frontend
+    spec:
+      containers:
+        - name: samaan-frontend
+          image: samaan-frontend:v1
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              cpu: 25m
+              memory: 32Mi
+            limits:
+              cpu: 200m
+              memory: 64Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: samaan-frontend
+spec:
+  type: NodePort
+  selector:
+    app: samaan-frontend
+  ports:
+    - port: 80
+      targetPort: 80
+      nodePort: 30081

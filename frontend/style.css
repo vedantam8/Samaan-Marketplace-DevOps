@@ -1,0 +1,268 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172033;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+.navbar {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #e87932;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #172033;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: #e87932;
+}
+
+.hero {
+    min-height: 530px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: #f5f7fa;
+}
+
+.hero-content {
+    max-width: 560px;
+}
+
+.eyebrow {
+    color: #e87932;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #e87932;
+}
+
+.hero-description {
+    color: #687386;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.primary-btn,
+.register-form button {
+    display: inline-block;
+    background: #e87932;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 14px 25px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.primary-btn:hover,
+.register-form button:hover {
+    background: #c65e20;
+}
+
+.hero-visual {
+    width: 350px;
+    min-height: 280px;
+    display: grid;
+    place-items: center;
+    background: #e9edf3;
+    border-radius: 25px;
+}
+
+.visual-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px #17203315;
+}
+
+.visual-icon {
+    font-size: 55px;
+}
+
+.visual-card h3 {
+    margin: 15px 0 8px;
+}
+
+.visual-card p,
+.feature-card p {
+    color: #687386;
+}
+
+.about {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.about h2,
+.register-info h2 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 35px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.feature-card {
+    text-align: left;
+    padding: 30px;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+}
+
+.register-section {
+    padding: 85px 8%;
+    background: #f5f7fa;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.register-info p {
+    color: #687386;
+}
+
+.register-form {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #17203312;
+}
+
+.register-form h2 {
+    margin-bottom: 25px;
+}
+
+.register-form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: 600;
+}
+
+.register-form input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce1e8;
+    border-radius: 7px;
+    outline: none;
+}
+
+.register-form input:focus {
+    border-color: #e87932;
+}
+
+.register-form button {
+    width: 100%;
+    margin-top: 22px;
+}
+
+#formMessage {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+footer {
+    padding: 35px 8%;
+    text-align: center;
+    background: #172033;
+    color: white;
+}
+
+footer p {
+    color: #b9c0cd;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .register-section {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 30px;
+    }
+
+    .about {
+        padding: 65px 7%;
+    }
+}
